@@ -13,56 +13,84 @@ AI teams in 2026 are no longer searching for more data, they seek **better infor
 
 ## What Types of Data Sell Best on Opendatabay in 2026
 
-The highest-demand datasets are:
+The strongest demand is for well-documented, rights-cleared data in the following areas:
 
-### 1. Domain-Specific Text
+### 1. Video Data
 
-* Finance (market analysis, trading signals, financial reports)
-* Healthcare (clinical notes, medical literature, patient data)
-* Legal (contracts, case law, regulatory documents)
-* SaaS (user interactions, support tickets, usage patterns)
-* E-commerce (product descriptions, reviews, transaction data)
+* Real-world activity, interaction and behaviour footage
+* First-person and egocentric video
+* Monocular, stereo and multi-camera video
+* Long-duration and domain-specific video
+* Video with reliable timestamps, captions or annotations
 
-### 2. Audio Data
+### 2. Robotics and Embodied AI Data
 
-* Filtered conversational data
-* Speech recognition training sets
-* Multi-speaker dialogues
-* Domain-specific voice data
+* Robot demonstrations and teleoperation data
+* Universal Manipulation Interface (UMI) trajectories and demonstrations
+* Sensor, action and state trajectories
+* IMU, tactile, force and proprioceptive sensor data
+* Manipulation, navigation and human-robot interaction data
+* Off-the-shelf datasets and bespoke data collection to specification
 
-### 3. Multi-Linguistic & Local Language Collections
+### 3. 3D Robotics and Spatial Data
 
-* Non-English language datasets
-* Regional dialects and variations
-* Low-resource language data
-* Translation pairs
+* LiDAR point clouds and depth data
+* Stereo camera, depth-camera and spatial-vision data
+* Motion capture, body pose and hand-tracking data
+* 3D scenes, meshes, maps and spatial reconstructions
+* Robot perception data aligned with actions or trajectories
 
-### 4. Human-Annotated Data
+### 4. Audio, Speech and Music Data
 
-* Instruction-following examples
-* Preference data for RLHF
-* Human feedback datasets
-* Expert-labelled annotations
+* Labelled conversations and multi-speaker dialogue
+* Speech recognition, transcription and diarisation data
+* Domain-specific voice and acoustic recordings
+* Rights-cleared music, sound effects and environmental audio
 
-### 5. Clean Logs & Documentation
+### 5. Video for Generative AI Training
 
-* Well-organised system logs
-* API documentation
-* Technical specifications
-* Structured operational data
+* Captioned video with temporal descriptions
+* Video and text pairs for video-generation models
+* Action, camera-motion and scene-transition annotations
+* Curated footage with clear rights for training and fine-tuning
 
-### 6. Multimedia for Generative AI
+### 6. Images for Generative AI, Model Training and Fine-Tuning
 
-* Images with detailed captions
-* Video with temporal annotations
-* Multi-modal datasets (text + image + audio)
+* Image and caption pairs
+* Labelled images for computer vision and visual understanding
+* High-quality, domain-specific image collections
+* Images with segmentation, detection, classification or preference labels
 
-### 7. Code Datasets
+### 7. Code Data
 
-* Programming language examples
-* Code-comment pairs
-* Repository data
-* Bug-fix patterns
+* Source code, documentation and API references
+* Code-review, issue, test and bug-fix data
+* Programming tutorials and instruction data
+* Repository data with clear licensing and provenance
+
+### 8. Text for Model Training
+
+* Domain-specific text for pre-training and fine-tuning
+* Instruction, question-answer and conversational data
+* Documents for RAG, search and knowledge systems
+* Multilingual and low-resource language collections
+
+### 9. Niche, Bespoke and Hard-to-Source Data
+
+Niche is particularly valuable where it is first-party, not scraped from the open web, and supplied with a clear right to license it for AI use. 
+
+Potential data products include:
+
+1. **Hard-to-source healthcare data**: De-identified, consented clinical workflows, medical imaging, care-pathway data or specialist annotations, supplied only where the provider has the right to license the data.
+2. **Drone and aerial data**: Rights-cleared drone footage, imagery, LiDAR or inspection data for mapping, infrastructure, construction, emergency response or environmental monitoring.
+3. **Defence, security and conflict data**: Lawfully licensable imagery, video, sensor data, simulations or event records for permitted research, analysis and model development, subject to applicable safety and export-control requirements.
+4. **Precision agriculture data**: Crop, soil, livestock, machinery, weather and field-imagery data for agricultural automation and forecasting.
+5. **Sensitive but licensable content**: Consent-based, rights-cleared data requiring controlled access, age gating, additional safeguards or a restricted field of use.
+6. **First-party, non-scraped web and product data**: Proprietary user journeys, support interactions, product events or operational records collected directly by the provider with the necessary permissions.
+7. **Industrial and manufacturing data**: Machine telemetry, quality-control imagery, maintenance records, process data and safety-event data.
+8. **Specialised scientific and laboratory data**: Experimental results, instrument readings, microscopy, chemistry or materials-science data with usable metadata and provenance.
+9. **Rare-environment and field-collection data**: Marine, underground, remote, extreme-weather or other hard-to-capture sensor, image, video or audio data.
+10. **Enterprise Operational Data**: Rights-cleared internal workflows, CRM, business-process records, operational events, support interactions, supply-chain data or decision logs that are not available on the open web.
 
 **Key Insight:** Quality, collection methods, and licensing are more important than raw volume or variety.
 
@@ -131,6 +159,7 @@ The highest-demand datasets are:
 * Use case examples
 * Quality metrics
 * Format specifications
+* Disclose Terms, exclusivity, license period
 
 ***
 
@@ -153,7 +182,10 @@ Calculate based on **labor hours to replicate:**
 * **Tiered pricing:** Offer different sizes or access levels
 * **Bundle options:** Combine related datasets
 * **Subscription vs. one-time:** Test different models
-* **Early-bird discounts:** Build initial customer base
+
+#### Price on Request
+
+Pricing depends on volume, licence terms and use case. Products priced above US$100,000 display **Request a Quote** instead of a public price. Opendatabay works with the provider and buyer to agree the scope, licence terms, delivery and price.
 
 \*\*Use marketplace \*\*
 

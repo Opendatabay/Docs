@@ -5,18 +5,22 @@ keywords: Opendatabay, Marketplace, Data Delivery, Downloadable Package, Data St
 
 # Data Delivery Methods
 
-Opendatabay supports multiple ways to deliver data from sellers to buyers, ensuring flexibility for different technical requirements and use cases.
+Opendatabay supports multiple ways to deliver data from sellers to buyers. Delivery is agreed during the procurement process and depends on the data volume, licence terms, security requirements and the buyer's technical environment.
+
+For many products, particularly larger datasets, the provider transfers data directly to the buyer's preferred approved location, such as an Amazon S3 bucket or another cloud-storage environment. Smaller datasets may be delivered by secure download link, Google Drive, S3 or another agreed method.
+
+Opendatabay works with the buyer and provider to agree what is possible, confirm the delivery requirements and help assess the information the provider needs to complete delivery.
 
 ## 1. Downloadable Package
 
-Direct file download after purchase completion.
+Secure file download or agreed direct transfer after purchase completion.
 
 **How it works:**
-- Buyer completes purchase
-- Instant access to download link
-- Files delivered in formats like CSV, XLS, JSON, Parquet, ZIP, or PDF
+- Buyer and provider agree the delivery details during procurement
+- Provider delivers through a secure link or directly to the agreed location
+- Files may be delivered in formats such as CSV, XLS, JSON, Parquet, ZIP or PDF
 
-**Best for:** One-time data needs, offline analysis, local storage
+**Best for:** One-time data needs, offline analysis, local storage and secure delivery of smaller datasets
 
 ---
 
