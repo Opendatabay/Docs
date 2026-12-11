@@ -34,6 +34,3 @@
 
 * [Important Link](important-links/links.md)
 
-***
-
-* [calculator](calculator.md)
